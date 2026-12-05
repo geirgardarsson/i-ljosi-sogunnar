@@ -7645,5 +7645,41 @@
       }
     ],
     "confidence": "high"
+  },
+  "bk8quu": {
+    "subject": "Utanríkistengsl Albaníu undir stjórn Envers Hoxha eftir seinni heimsstyrjöld: slit við Júgóslavíu, Sovétríkin og Kína og vaxandi einangrun landsins",
+    "series": {
+      "key": "enver-hoxha",
+      "part": 3
+    },
+    "places": [
+      {
+        "ref": "tirana",
+        "role": "primary"
+      },
+      {
+        "ref": "belgrad",
+        "role": "secondary",
+        "note": "Albanía slítur tengslum við Júgóslavíu Títós 1948"
+      },
+      {
+        "ref": "moskva",
+        "role": "secondary",
+        "note": "Bandalag við Sovétríkin þar til slitnaði upp úr 1961"
+      },
+      {
+        "ref": "peking",
+        "role": "secondary",
+        "note": "Bandalag við Kína Maós þar til 1978"
+      }
+    ],
+    "spans": [
+      {
+        "start": 1944,
+        "end": 1985,
+        "approx": true
+      }
+    ],
+    "confidence": "medium"
   }
 }

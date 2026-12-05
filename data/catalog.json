@@ -1,5 +1,5 @@
 {
- "fetched": "2026-11-20T18:32:28.489Z",
+ "fetched": "2026-12-05T16:57:35.373Z",
  "program": 23795,
  "programTitle": "Í ljósi sögunnar",
  "episodes": [
@@ -2313,7 +2313,7 @@
    "description": "Í þættinum er fjallað um hollenska listamanninn Han van Meegeren, sem falsaði verk eftir landa sinn, 17. aldar-meistarann Johannes Vermeer, á þriðja og fjórða áratug síðustu aldar. Van Meegeren blekkti helstu listaspekúlanta Hollands og seldi falsanir sínar fyrir himinháar fjárhæðir, en upp komst um hann að lokum.",
    "firstrun": "2023-02-03",
    "durationSec": 2673,
-   "audio": "https://ruv-radio.akamaized.net/opid/5394196D0.mp3",
+   "audio": "https://ruv-radio.akamaized.net/opid/5522542D0.mp3",
    "image": "https://myndir.ruv.is/eyJidWNrZXQiOiJydXYtcHJvZC1ydXZpcy1wdWJsaWMiLCJrZXkiOiJtZWRpYS9wdWJsaWMvS3JpbmdsdW15bmRpci9oZF9wb3N0ZXJzLzdocWtzNS1ldmcybm8uanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjo5NjAsImhlaWdodCI6NTQwfSwidG9Gb3JtYXQiOiJ3ZWJwIn19"
   },
   {
@@ -3303,8 +3303,17 @@
    "description": "Í þættinum er fjallað um flugslysið sem dró aðalritara Sameinuðu þjóðanna Dag Hammarskjöld til dauða í Norður-Ródesíu 1961.",
    "firstrun": "2026-11-20",
    "durationSec": 2399,
-   "audio": "https://ruv-radio.akamaized.net/opid/5482784D0.mp3",
+   "audio": "https://ruv-radio.akamaized.net/opid/5482834D0.mp3",
    "image": "https://myndir.ruv.is/eyJidWNrZXQiOiJydXYtcHJvZC1ydXZpcy1wdWJsaWMiLCJrZXkiOiJtZWRpYS9wdWJsaWMvb3JpZ2luYWxfaW1hZ2VzL0hhbW1hci5wbmciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjk2MCwiaGVpZ2h0Ijo1NDB9LCJ0b0Zvcm1hdCI6IndlYnAifX0="
+  },
+  {
+   "id": "bk8quu",
+   "title": "Albanía og umheimurinn",
+   "description": "Í þættinum er haldið áfram að fjalla um sögu Albaníu á síðari hluta tuttugustu aldar.",
+   "firstrun": "2026-12-04",
+   "durationSec": 2398,
+   "audio": "https://ruv-radio.akamaized.net/opid/5482905D0.mp3",
+   "image": "https://myndir.ruv.is/eyJidWNrZXQiOiJydXYtcHJvZC1ydXZpcy1wdWJsaWMiLCJrZXkiOiJtZWRpYS9wdWJsaWMvb3JpZ2luYWxfaW1hZ2VzL2VudmVyMi5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjk2MCwiaGVpZ2h0Ijo1NDB9LCJ0b0Zvcm1hdCI6IndlYnAifX0="
   }
  ]
 }
