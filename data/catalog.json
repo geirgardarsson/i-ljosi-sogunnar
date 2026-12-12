@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-05T16:57:35.373Z",
+ "fetched": "2026-12-12T16:38:09.045Z",
  "program": 23795,
  "programTitle": "Í ljósi sögunnar",
  "episodes": [
@@ -3312,8 +3312,17 @@
    "description": "Í þættinum er haldið áfram að fjalla um sögu Albaníu á síðari hluta tuttugustu aldar.",
    "firstrun": "2026-12-04",
    "durationSec": 2398,
-   "audio": "https://ruv-radio.akamaized.net/opid/5482905D0.mp3",
+   "audio": "https://ruv-radio.akamaized.net/opid/5482835D0.mp3",
    "image": "https://myndir.ruv.is/eyJidWNrZXQiOiJydXYtcHJvZC1ydXZpcy1wdWJsaWMiLCJrZXkiOiJtZWRpYS9wdWJsaWMvb3JpZ2luYWxfaW1hZ2VzL2VudmVyMi5qcGciLCJlZGl0cyI6eyJyZXNpemUiOnsid2lkdGgiOjk2MCwiaGVpZ2h0Ijo1NDB9LCJ0b0Zvcm1hdCI6IndlYnAifX0="
+  },
+  {
+   "id": "bk8quv",
+   "title": "Síðustu ár Envers Hoxha",
+   "description": "Síðasti þáttur um ævi og valdatíð Envers Hoxha, einræðisherra í Albaníu á ofanverðri 20. öld.",
+   "firstrun": "2026-12-11",
+   "durationSec": 2472,
+   "audio": "https://ruv-radio.akamaized.net/opid/5482906D0.mp3",
+   "image": "https://myndir.ruv.is/eyJidWNrZXQiOiJydXYtcHJvZC1ydXZpcy1wdWJsaWMiLCJrZXkiOiJtZWRpYS9wdWJsaWMvb3JpZ2luYWxfaW1hZ2VzL2VudmVycnIuanBnIiwiZWRpdHMiOnsicmVzaXplIjp7IndpZHRoIjo5NjAsImhlaWdodCI6NTQwfSwidG9Gb3JtYXQiOiJ3ZWJwIn19"
   }
  ]
 }
